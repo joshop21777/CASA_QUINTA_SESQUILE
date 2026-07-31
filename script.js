@@ -6,7 +6,7 @@ const galleryItems = [
   { src: "master_bedroom.jpeg", category: "interior", caption: "Alcoba principal con vista panorámica" },
   { src: "game_bbq_room_1.jpeg", category: "recreacion", caption: "Quiosco de juegos" },
   { src: "spa.jpeg", category: "bienestar", caption: "Spa privado" },
-  { src: "drone-pic-with-outline.PNG", category: "exterior", caption: "Vista aérea del lote" },
+  { src: "drone_pic_with_outline_jpeg.jpeg", category: "exterior", caption: "Vista aérea del lote" },
   { src: "great_side_profile_of_house_and_tennis_court.jpeg", category: "exterior", caption: "Casa, jardines y cancha" },
   { src: "kitchen.jpeg", category: "interior", caption: "Cocina integral" },
   { src: "ping_pong_table_with_very_nice_view.jpeg", category: "recreacion", caption: "Terraza con mesa de ping-pong" },
