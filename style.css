@@ -501,8 +501,10 @@ button {
 .nearby-note {
   margin-top: 1.4rem;
   padding: 1.25rem 1.35rem;
+  border: 1px solid rgba(23, 63, 54, 0.12);
   border-left: 3px solid var(--gold);
-  background: var(--cream);
+  border-radius: 0 10px 10px 0;
+  background-color: #f5f0e6;
 }
 
 .nearby-note span {
