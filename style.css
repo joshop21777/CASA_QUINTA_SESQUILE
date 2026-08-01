@@ -150,6 +150,35 @@ button {
   gap: clamp(1.2rem, 2.5vw, 2.7rem);
 }
 
+.header-navigation {
+  display: flex;
+  align-items: center;
+  gap: clamp(0.8rem, 1.5vw, 1.4rem);
+  margin-left: auto;
+}
+
+.nav-language {
+  display: inline-grid;
+  place-items: center;
+  min-width: 42px;
+  min-height: 34px;
+  padding: 0.35rem 0.55rem;
+  border: 1px solid rgba(255, 255, 255, 0.55);
+  border-radius: 999px;
+  color: white;
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-decoration: none;
+  transition: background 180ms ease, color 180ms ease;
+}
+
+.nav-language:hover,
+.nav-language:focus-visible {
+  background: white;
+  color: var(--forest);
+}
+
 .main-nav a {
   position: relative;
   color: inherit;
@@ -1124,6 +1153,19 @@ button {
     position: absolute;
     width: calc(100% - 2.4rem);
     padding-top: 1.1rem;
+    gap: 0.6rem;
+  }
+
+  .header-navigation {
+    margin-left: auto;
+  }
+
+  .nav-language {
+    position: relative;
+    z-index: 23;
+    min-width: 40px;
+    min-height: 40px;
+    background: rgba(255, 255, 255, 0.12);
   }
 
   .menu-toggle {
